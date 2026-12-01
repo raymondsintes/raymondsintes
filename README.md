@@ -5,3 +5,5 @@
 <p align="center">c+h & whispers are always ok! talk to me however you want</p>
 <p align="center">im almost always sitting at spawn benches and/or with friends</p>
 <p align="center">no dni, i block freely, dont int with me if you are 15 & under. i am 18</p>
+<p align="center">if you're an oomf in law thats 15 feel free to int just iwc, 14 and under dni though
+<p align="center">my friend requests are off but dont feel shy asking me to friend you! esp if we interacted before!
