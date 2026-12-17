@@ -8,13 +8,13 @@
 <details>
   <summary>info</summary>
   </br>
-  C+H and whispers are always welcome unless said otherwise
+  c+h and whispers are always welcome unless said otherwise
   </br>
   usually at spawn benches and/or with friends
   </br> 
   i block freely, 15 & under dni, i am 18
   </br> 
-  oomfs in law that are 15 can int, just iwc
+  oomfs in law that are 15 can int, just iwc + dont friend me
   </br>
   my friend reqs are off, but dont feel shy asking to be my friend
 </details>
